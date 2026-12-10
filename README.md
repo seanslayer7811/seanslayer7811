@@ -19,6 +19,7 @@ Each mod has a **Download** link to its latest release. Most releases have a **S
 - [ZeroSpace Access](https://github.com/seanslayer7811/zerospace-access): menus. [Download](https://github.com/seanslayer7811/zerospace-access/releases/latest)
 - [Age of Empires IV Access](https://github.com/seanslayer7811/aoe4-access): radial menu reader. [Download](https://github.com/seanslayer7811/aoe4-access/releases/latest)
 - [NEBULOUS: Fleet Command Access](https://github.com/seanslayer7811/nebulous-access): menus and ship battles. [Download](https://github.com/seanslayer7811/nebulous-access/releases/latest)
+- [Defilade Access](https://github.com/seanslayer7811/defilade-access): menus, battles from the keyboard and the tutorial. [Download](https://github.com/seanslayer7811/defilade-access/releases/latest)
 
 - [Generals Zero Hour Access](https://github.com/seanslayer7811/zh-access): menu speech built into the community game code. [Download](https://github.com/seanslayer7811/zh-access/releases/latest)
 - [Generals Zero Hour Access for Generals Online](https://github.com/seanslayer7811/zh-access-online): the same menu speech for the Generals Online game code.
