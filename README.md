@@ -23,7 +23,7 @@ Each mod has a **Download** link to its latest release. Most releases have a **S
 
 - [Generals Zero Hour Access](https://github.com/seanslayer7811/zh-access): menu speech built into the community game code. [Download](https://github.com/seanslayer7811/zh-access/releases/latest)
 - [Generals Zero Hour Access for Generals Online](https://github.com/seanslayer7811/zh-access-online): the same menu speech for the Generals Online game code.
-- [Warcraft III Access](https://github.com/seanslayer7811/wc3-access): Reforged menus. [Download](https://github.com/seanslayer7811/wc3-access/releases/latest)
+- [Warcraft III Access](https://github.com/seanslayer7811/wc3-access): Reforged menus, skirmish matches and the campaign. [Download](https://github.com/seanslayer7811/wc3-access/releases/latest)
 - [Ashes of the Singularity II Access](https://github.com/seanslayer7811/ashes2-access): menus, multiplayer and much of the match. [Download](https://github.com/seanslayer7811/ashes2-access/releases/latest)
 - [R.U.S.E. Access](https://github.com/seanslayer7811/ruse-access): menus, skirmish matches, the tutorial and missions. [Download](https://github.com/seanslayer7811/ruse-access/releases/latest)
 ## City building and survival
